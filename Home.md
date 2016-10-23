@@ -202,7 +202,7 @@ It seems that, even with the "Store references in Document" option checked, Zote
 
 ## Mendeley Fields
 
-Examples generated with Mendeley Desktop v1.17.
+Examples generated with Mendeley Desktop v1.16.3.
 
 ### Single-item Mendeley citation
 
