@@ -4,6 +4,11 @@ This page provides background information on how Reference Extractor extracts it
 
 Below are some examples of how Zotero and Mendeley embed item metadata in these fields.
 
+  * [Zotero Fields](#zotero-fields)
+    + [Single-item Zotero citation](#single-item-zotero-citation)
+    + [Multi-item Zotero citation](#multi-item-zotero-citation)
+    + [Zotero bibliography with 'uncited' items](#zotero-bibliography-with--uncited--items)
+
 ## Zotero Fields
 
 Examples generated with Zotero 4.0.29.10.
